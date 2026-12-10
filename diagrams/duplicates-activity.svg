@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="3280" height="2670" viewBox="0 0 3280 2670">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#263647" /></marker></defs>
+<rect width="3280" height="2670" fill="white" />
+<rect x="40" y="140" width="940" height="2290" rx="8" fill="#fafdff" stroke="#aebac7" stroke-width="1.5" />
+<text x="56" y="170.0" text-anchor="start" font-family="Arial" font-size="21" font-weight="bold" fill="#263647">activity AnalyzeGroups — найти и классифицировать группы</text>
+<rect x="1010" y="140" width="1050" height="2290" rx="8" fill="#fcfefa" stroke="#aebac7" stroke-width="1.5" />
+<text x="1026" y="170.0" text-anchor="start" font-family="Arial" font-size="21" font-weight="bold" fill="#263647">activity ExecutePacket — подготовить и выполнить пакет</text>
+<rect x="2090" y="140" width="1150" height="2290" rx="8" fill="#fffdfb" stroke="#aebac7" stroke-width="1.5" />
+<text x="2106" y="170.0" text-anchor="start" font-family="Arial" font-size="21" font-weight="bold" fill="#263647">activity MergeGroup — атомарное слияние одной группы</text>
+<rect x="2490" y="550" width="700" height="1350" rx="8" fill="#f5fbf3" stroke="#aebac7" stroke-width="1.5" stroke-dasharray="9 5" />
+<text x="2506" y="580.0" text-anchor="start" font-family="Arial" font-size="20" font-weight="bold" fill="#263647">Транзакция группы • изменения + успешный итог</text>
+<polyline points="504,238 504,275" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="504,360 504,420" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="504,470 504,530" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="479,445 310,445" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="194,505 194,550" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="504,635 504,700" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="504,790 504,850" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="504,970 504,1050" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="504,1100 504,1160" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="479,1075 58,1075 58,2222 300,2222" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="504,1245 504,1305" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="504,1415 504,1475" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="504,1580 504,1650" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="474,1680 192,1680 192,1780" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="504,1710 485,1710 485,1780" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="534,1680 790,1680 790,1780" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="192,1880 192,1995 479,1995" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="485,1880 485,1925 504,1925 504,1970" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="790,1880 790,1995 529,1995" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="504,2020 504,2070 950,2070 950,1075 529,1075" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="504,2265 504,2320" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="1524,238 1524,275" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="1524,365 1524,435" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="1524,485 1524,560" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="1499,460 1280,460" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="1164,535 1164,590" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="1524,680 1524,760" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="1499,785 1280,785" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="1164,870 1164,930" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="1524,810 1524,965" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="1549,990 1890,990 1890,1040" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="1889,1140 1889,1200" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="1524,1015 1524,1100" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="1524,1195 1524,1255" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="1524,1350 1524,1440" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="1499,1465 1290,1465" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="1164,1555 1164,1620" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="1290,1150 1245,1165 1270,1180 1240,1195 1265,1210 1235,1225 1190,1225 1190,1435" fill="none" stroke="#a93333" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="1524,1490 1524,1680" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="1499,1705 1372,1705 1372,1790" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="1549,1705 1852,1705 1852,1790" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="1372,1900 1372,2035 1499,2035" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="1852,1900 1852,2035 1549,2035" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="1524,2060 1524,2110 2040,2110 2040,905 1578,905 1578,990 1549,990" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="2749,238 2749,270" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="2749,375 2749,440" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="2724,465 2425,465" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="2279,530 2279,595" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="2749,490 2749,620" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="2835,695 2835,745" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="2835,840 2835,890" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="2835,1000 2835,1050" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="2835,1150 2835,1200" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="2835,1295 2835,1390" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="2835,1440 2835,1500" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="2810,1415 2460,1415 2460,1350 2435,1350" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="2835,1580 2835,1630" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="2835,1735 2835,1785" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="2835,1860 2835,1940" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="2835,1990 2835,2070" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="2835,2155 2835,2220" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="2278,1425 2278,1510" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="2278,1560 2278,1660" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="2279,1755 2279,1810" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="2253,1535 2110,1535 2110,2050 2279,2050 2279,2100" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="2279,2215 2279,2290" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="2810,1965 2460,1965 2460,2157 2435,2157" fill="none" stroke="#263647" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<polyline points="2490,1090 2450,1105 2475,1120 2445,1135 2470,1150 2440,1165 2435,1280" fill="none" stroke="#a93333" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" />
+<text x="54" y="58.22" text-anchor="start" font-family="Arial" font-size="33" font-weight="bold" fill="#263647">UML • Логика анализа и безопасного слияния</text>
+<text x="54" y="105.3" text-anchor="start" font-family="Arial" font-size="20" font-weight="normal" fill="#596b7f">Диаграмма активности • три связанные активности: AnalyzeGroups → ExecutePacket → MergeGroup • обозначения и правила — внизу</text>
+<ellipse cx="504.0" cy="224.0" rx="12.0" ry="12.0" fill="#263647" stroke="#263647" stroke-width="2" />
+<rect x="300" y="275" width="410" height="85" rx="12" fill="#eaf3ff" stroke="#263647" stroke-width="1.8" />
+<text x="505.0" y="311.1" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">Создать запуск; проверить чтение,</text>
+<text x="505.0" y="337.5" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">журнал и отсутствие второго процесса</text>
+<polygon points="504.0,420 529,445.0 504.0,470 479,445.0" fill="#ffffff" stroke="#263647" stroke-width="2" />
+<text x="505.0" y="401.46" text-anchor="middle" font-family="Arial" font-size="19" font-weight="normal" fill="#263647">Условия готовы?</text>
+<rect x="75" y="415" width="235" height="90" rx="12" fill="#ffeded" stroke="#263647" stroke-width="1.8" />
+<text x="192.5" y="454.24" text-anchor="middle" font-family="Arial" font-size="18" font-weight="normal" fill="#263647">Остановить анализ;</text>
+<text x="192.5" y="478.0" text-anchor="middle" font-family="Arial" font-size="18" font-weight="normal" fill="#263647">исполнение недоступно</text>
+<ellipse cx="194.0" cy="564.0" rx="12.0" ry="12.0" fill="#ffffff" stroke="#263647" stroke-width="2" />
+<circle cx="194.0" cy="564.0" r="7.5600000000000005" fill="#263647" />
+<rect x="300" y="530" width="410" height="105" rx="12" fill="#eaf3ff" stroke="#263647" stroke-width="1.8" />
+<text x="505.0" y="562.9" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">Прочитать весь справочник и контакты;</text>
+<text x="505.0" y="589.3" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">разделить виды клиентов;</text>
+<text x="505.0" y="615.6999999999999" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">проверить прошлые попытки</text>
+<rect x="300" y="700" width="410" height="90" rx="12" fill="#eaf3ff" stroke="#263647" stroke-width="1.8" />
+<text x="505.0" y="738.5999999999999" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">Нормализовать копии данных;</text>
+<text x="505.0" y="764.9999999999999" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">оригиналы в базе не менять</text>
+<rect x="300" y="850" width="410" height="120" rx="12" fill="#eaf3ff" stroke="#263647" stroke-width="1.8" />
+<text x="505.0" y="877.1999999999999" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">Собрать кандидатов из всех карточек:</text>
+<text x="505.0" y="903.5999999999999" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">ЮЛ — вид + ИНН + КПП;</text>
+<text x="505.0" y="929.9999999999999" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">ФЛ — полное ФИО + общий телефон;</text>
+<text x="505.0" y="956.4" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">не связывать группы по цепочке</text>
+<polygon points="504.0,1050 529,1075.0 504.0,1100 479,1075.0" fill="#ffffff" stroke="#263647" stroke-width="2" />
+<text x="505.0" y="1024.46" text-anchor="middle" font-family="Arial" font-size="19" font-weight="normal" fill="#263647">Есть ещё группы?</text>
+<rect x="300" y="1160" width="410" height="85" rx="12" fill="#eaf3ff" stroke="#263647" stroke-width="1.8" />
+<text x="505.0" y="1196.1" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">Взять всю группу из 2+ карточек;</text>
+<text x="505.0" y="1222.5" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">проверить личность и состав</text>
+<rect x="300" y="1305" width="410" height="110" rx="12" fill="#eaf3ff" stroke="#263647" stroke-width="1.8" />
+<text x="505.0" y="1342.36" text-anchor="middle" font-family="Arial" font-size="18" font-weight="normal" fill="#263647">Прочитать все ссылки и связанные объекты;</text>
+<text x="505.0" y="1366.12" text-anchor="middle" font-family="Arial" font-size="18" font-weight="normal" fill="#263647">проверить полноту, ограничения</text>
+<text x="505.0" y="1389.8799999999999" text-anchor="middle" font-family="Arial" font-size="18" font-weight="normal" fill="#263647">и допустимость каждой основной</text>
+<rect x="300" y="1475" width="410" height="105" rx="12" fill="#eaf3ff" stroke="#263647" stroke-width="1.8" />
+<text x="505.0" y="1507.8999999999999" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">Сравнить поля всех участников;</text>
+<text x="505.0" y="1534.3" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">собрать уникальные данные и план;</text>
+<text x="505.0" y="1560.6999999999998" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">зафиксировать причины и решения</text>
+<polygon points="504.0,1650 534,1680.0 504.0,1710 474,1680.0" fill="#ffffff" stroke="#263647" stroke-width="2" />
+<text x="500.0" y="1629.46" text-anchor="middle" font-family="Arial" font-size="19" font-weight="normal" fill="#263647">Классификация группы</text>
+<rect x="75" y="1780" width="235" height="100" rx="12" fill="#ffeded" stroke="#263647" stroke-width="1.8" />
+<text x="192.5" y="1813.34" text-anchor="middle" font-family="Arial" font-size="17" font-weight="normal" fill="#263647">Заблокированные группы</text>
+<text x="192.5" y="1835.78" text-anchor="middle" font-family="Arial" font-size="17" font-weight="normal" fill="#263647">Причины и следующее</text>
+<text x="192.5" y="1858.22" text-anchor="middle" font-family="Arial" font-size="17" font-weight="normal" fill="#263647">действие</text>
+<rect x="355" y="1780" width="260" height="100" rx="12" fill="#fff5da" stroke="#263647" stroke-width="1.8" />
+<text x="485.0" y="1824.88" text-anchor="middle" font-family="Arial" font-size="16" font-weight="normal" fill="#263647">Конфликты реквизитов</text>
+<text x="485.0" y="1846.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="normal" fill="#263647">Выбрать основную / значения</text>
+<rect x="665" y="1780" width="250" height="100" rx="12" fill="#eaf7ed" stroke="#263647" stroke-width="1.8" />
+<text x="790.0" y="1824.2399999999998" text-anchor="middle" font-family="Arial" font-size="18" font-weight="normal" fill="#263647">Быстрые решения</text>
+<text x="790.0" y="1847.9999999999998" text-anchor="middle" font-family="Arial" font-size="18" font-weight="normal" fill="#263647">Полный допустимый план</text>
+<polygon points="504.0,1970 529,1995.0 504.0,2020 479,1995.0" fill="#ffffff" stroke="#263647" stroke-width="2" />
+<rect x="300" y="2180" width="410" height="85" rx="12" fill="#eaf3ff" stroke="#263647" stroke-width="1.8" />
+<text x="505.0" y="2216.1000000000004" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">Сохранить версию анализа;</text>
+<text x="505.0" y="2242.5000000000005" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">показать три рабочих списка</text>
+<ellipse cx="504.0" cy="2334.0" rx="12.0" ry="12.0" fill="#ffffff" stroke="#263647" stroke-width="2" />
+<circle cx="504.0" cy="2334.0" r="7.5600000000000005" fill="#263647" />
+<ellipse cx="1524.0" cy="224.0" rx="12.0" ry="12.0" fill="#263647" stroke="#263647" stroke-width="2" />
+<rect x="1290" y="275" width="470" height="90" rx="12" fill="#eaf7ed" stroke="#263647" stroke-width="1.8" />
+<text x="1525.0" y="313.6" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">Пользователь: выбрать готовые группы</text>
+<text x="1525.0" y="340.0" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">и открыть предпросмотр всего пакета</text>
+<polygon points="1524.0,435 1549,460.0 1524.0,485 1499,460.0" fill="#ffffff" stroke="#263647" stroke-width="2" />
+<text x="1520.0" y="412.46" text-anchor="middle" font-family="Arial" font-size="19" font-weight="normal" fill="#263647">План явно подтверждён?</text>
+<rect x="1040" y="440" width="240" height="95" rx="12" fill="#f3f5f8" stroke="#263647" stroke-width="1.8" />
+<text x="1160.0" y="469.86" text-anchor="middle" font-family="Arial" font-size="18" font-weight="normal" fill="#263647">Сохранить анализ;</text>
+<text x="1160.0" y="493.62" text-anchor="middle" font-family="Arial" font-size="18" font-weight="normal" fill="#263647">бизнес-данные</text>
+<text x="1160.0" y="517.38" text-anchor="middle" font-family="Arial" font-size="18" font-weight="normal" fill="#263647">не менять</text>
+<ellipse cx="1164.0" cy="604.0" rx="12.0" ry="12.0" fill="#ffffff" stroke="#263647" stroke-width="2" />
+<circle cx="1164.0" cy="604.0" r="7.5600000000000005" fill="#263647" />
+<rect x="1290" y="560" width="470" height="120" rx="12" fill="#eaf3ff" stroke="#263647" stroke-width="1.8" />
+<text x="1525.0" y="600.4" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">Проверить весь пакет до первой записи:</text>
+<text x="1525.0" y="626.8" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">состав, версии данных, права исполнителя,</text>
+<text x="1525.0" y="653.1999999999999" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">журнал, защита от новых ссылок / обменов</text>
+<polygon points="1524.0,760 1549,785.0 1524.0,810 1499,785.0" fill="#ffffff" stroke="#263647" stroke-width="2" />
+<text x="1525.0" y="737.46" text-anchor="middle" font-family="Arial" font-size="19" font-weight="normal" fill="#263647">Все проверки пройдены?</text>
+<rect x="1040" y="760" width="240" height="110" rx="12" fill="#ffeded" stroke="#263647" stroke-width="1.8" />
+<text x="1160.0" y="798.3399999999999" text-anchor="middle" font-family="Arial" font-size="17" font-weight="normal" fill="#263647">Отклонить весь пакет;</text>
+<text x="1160.0" y="820.78" text-anchor="middle" font-family="Arial" font-size="17" font-weight="normal" fill="#263647">снять подтверждение;</text>
+<text x="1160.0" y="843.2199999999999" text-anchor="middle" font-family="Arial" font-size="17" font-weight="normal" fill="#263647">повторить AnalyzeGroups</text>
+<ellipse cx="1164.0" cy="944.0" rx="12.0" ry="12.0" fill="#ffffff" stroke="#263647" stroke-width="2" />
+<circle cx="1164.0" cy="944.0" r="7.5600000000000005" fill="#263647" />
+<polygon points="1524.0,965 1549,990.0 1524.0,1015 1499,990.0" fill="#ffffff" stroke="#263647" stroke-width="2" />
+<text x="1527.5" y="945.46" text-anchor="middle" font-family="Arial" font-size="19" font-weight="normal" fill="#263647">Есть следующая группа?</text>
+<rect x="1765" y="1040" width="255" height="100" rx="12" fill="#f3f5f8" stroke="#263647" stroke-width="1.8" />
+<text x="1892.5" y="1084.2399999999998" text-anchor="middle" font-family="Arial" font-size="18" font-weight="normal" fill="#263647">Показать итоги пакета;</text>
+<text x="1892.5" y="1107.9999999999998" text-anchor="middle" font-family="Arial" font-size="18" font-weight="normal" fill="#263647">открыть / скачать протокол</text>
+<ellipse cx="1889.0" cy="1214.0" rx="12.0" ry="12.0" fill="#ffffff" stroke="#263647" stroke-width="2" />
+<circle cx="1889.0" cy="1214.0" r="7.5600000000000005" fill="#263647" />
+<rect x="1290" y="1100" width="470" height="95" rx="12" fill="#eaf3ff" stroke="#263647" stroke-width="1.8" />
+<text x="1525.0" y="1127.8999999999999" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">Взять следующую независимую группу;</text>
+<text x="1525.0" y="1154.3" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">записать начало попытки</text>
+<text x="1525.0" y="1180.6999999999998" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">вне бизнес-транзакции</text>
+<rect x="1290" y="1255" width="470" height="95" rx="12" fill="#eaf7ed" stroke="#263647" stroke-width="3" />
+<text x="1525.0" y="1296.1" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">«callBehavior» MergeGroup</text>
+<text x="1525.0" y="1322.5" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">Вызвать атомарное слияние группы</text>
+<polygon points="1524.0,1440 1549,1465.0 1524.0,1490 1499,1465.0" fill="#ffffff" stroke="#263647" stroke-width="2" />
+<text x="1522.5" y="1391.42" text-anchor="middle" font-family="Arial" font-size="19" font-weight="normal" fill="#263647">Исход достоверен</text>
+<text x="1522.5" y="1416.5" text-anchor="middle" font-family="Arial" font-size="19" font-weight="normal" fill="#263647">и журнал доступен?</text>
+<rect x="1040" y="1435" width="250" height="120" rx="12" fill="#ffeded" stroke="#263647" stroke-width="1.8" />
+<text x="1165.0" y="1477.36" text-anchor="middle" font-family="Arial" font-size="18" font-weight="normal" fill="#263647">Остановить пакет:</text>
+<text x="1165.0" y="1501.12" text-anchor="middle" font-family="Arial" font-size="18" font-weight="normal" fill="#263647">«Требует проверки»;</text>
+<text x="1165.0" y="1524.8799999999999" text-anchor="middle" font-family="Arial" font-size="18" font-weight="normal" fill="#263647">без слепого повтора</text>
+<ellipse cx="1164.0" cy="1634.0" rx="12.0" ry="12.0" fill="#ffffff" stroke="#263647" stroke-width="2" />
+<circle cx="1164.0" cy="1634.0" r="7.5600000000000005" fill="#263647" />
+<polygon points="1524.0,1680 1549,1705.0 1524.0,1730 1499,1705.0" fill="#ffffff" stroke="#263647" stroke-width="2" />
+<text x="1525.0" y="1652.46" text-anchor="middle" font-family="Arial" font-size="19" font-weight="normal" fill="#263647">Результат группы?</text>
+<rect x="1230" y="1790" width="285" height="110" rx="12" fill="#ffeded" stroke="#263647" stroke-width="1.8" />
+<text x="1372.5" y="1826.38" text-anchor="middle" font-family="Arial" font-size="19" font-weight="normal" fill="#263647">Группу заблокировать;</text>
+<text x="1372.5" y="1851.46" text-anchor="middle" font-family="Arial" font-size="19" font-weight="normal" fill="#263647">сохранить ошибку</text>
+<text x="1372.5" y="1876.5400000000002" text-anchor="middle" font-family="Arial" font-size="19" font-weight="normal" fill="#263647">и подтверждённый откат</text>
+<rect x="1700" y="1790" width="305" height="110" rx="12" fill="#eaf7ed" stroke="#263647" stroke-width="1.8" />
+<text x="1852.5" y="1827.36" text-anchor="middle" font-family="Arial" font-size="18" font-weight="normal" fill="#263647">Принять подтверждённый успех;</text>
+<text x="1852.5" y="1851.12" text-anchor="middle" font-family="Arial" font-size="18" font-weight="normal" fill="#263647">предыдущие успешные группы</text>
+<text x="1852.5" y="1874.8799999999999" text-anchor="middle" font-family="Arial" font-size="18" font-weight="normal" fill="#263647">не откатывать</text>
+<polygon points="1524.0,2010 1549,2035.0 1524.0,2060 1499,2035.0" fill="#ffffff" stroke="#263647" stroke-width="2" />
+<rect x="1060" y="2160" width="950" height="210" rx="4" fill="#fff5da" stroke="none" />
+<line x1="1060" y1="2160" x2="1060" y2="2370" stroke="#94a9c1" stroke-width="4" />
+<text x="1074" y="2219.0" text-anchor="start" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">Работа со списками до запуска: конфликты → выбор источников → явное</text>
+<text x="1074" y="2245.4" text-anchor="start" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">«Сохранить решения в готовые» → проверка → готовность. Блокировки:</text>
+<text x="1074" y="2271.8" text-anchor="start" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">исправление вне обработки → повторный AnalyzeGroups. Изменение</text>
+<text x="1074" y="2298.2" text-anchor="start" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">данных / основной отменяет пакетный выбор и подтверждение плана.</text>
+<text x="1074" y="2324.6" text-anchor="start" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">Ошибка журнала на любом этапе исполнения останавливает пакет.</text>
+<ellipse cx="2749.0" cy="224.0" rx="12.0" ry="12.0" fill="#263647" stroke="#263647" stroke-width="2" />
+<rect x="2530" y="270" width="480" height="105" rx="12" fill="#eaf3ff" stroke="#263647" stroke-width="1.8" />
+<text x="2770.0" y="302.90000000000003" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">Захватить защиту; повторно проверить</text>
+<text x="2770.0" y="329.3" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">версии группы, ссылки, права и условия</text>
+<text x="2770.0" y="355.70000000000005" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">непосредственно перед транзакцией</text>
+<polygon points="2749.0,440 2774,465.0 2749.0,490 2724,465.0" fill="#ffffff" stroke="#263647" stroke-width="2" />
+<text x="2750.0" y="417.46" text-anchor="middle" font-family="Arial" font-size="19" font-weight="normal" fill="#263647">Группа актуальна и защищена?</text>
+<rect x="2130" y="420" width="295" height="110" rx="12" fill="#ffeded" stroke="#263647" stroke-width="1.8" />
+<text x="2277.5" y="469.55999999999995" text-anchor="middle" font-family="Arial" font-size="17" font-weight="normal" fill="#263647">Вернуть подтверждённый отказ</text>
+<text x="2277.5" y="491.99999999999994" text-anchor="middle" font-family="Arial" font-size="17" font-weight="normal" fill="#263647">до изменений; записать причину</text>
+<ellipse cx="2279.0" cy="609.0" rx="12.0" ry="12.0" fill="#ffffff" stroke="#263647" stroke-width="2" />
+<circle cx="2279.0" cy="609.0" r="7.5600000000000005" fill="#263647" />
+<rect x="2550" y="620" width="570" height="75" rx="12" fill="#eaf7ed" stroke="#263647" stroke-width="1.8" />
+<text x="2835.0" y="664.3" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">Начать транзакцию</text>
+<rect x="2550" y="745" width="570" height="95" rx="12" fill="#eaf7ed" stroke="#263647" stroke-width="1.8" />
+<text x="2835.0" y="786.0999999999999" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">Перенести выбранные одиночные реквизиты;</text>
+<text x="2835.0" y="812.4999999999999" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">сохранить уникальные многозначные данные</text>
+<rect x="2550" y="890" width="570" height="110" rx="12" fill="#eaf7ed" stroke="#263647" stroke-width="1.8" />
+<text x="2835.0" y="925.4" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">Перепривязать договоры, счета, контакты</text>
+<text x="2835.0" y="951.8" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">и поддержанные связанные объекты;</text>
+<text x="2835.0" y="978.1999999999999" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">договоры не объединять, ID и условия сохранить</text>
+<rect x="2550" y="1050" width="570" height="100" rx="12" fill="#eaf7ed" stroke="#263647" stroke-width="1.8" />
+<text x="2835.0" y="1080.3999999999999" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">Заменить ссылки согласованно с учётом</text>
+<text x="2835.0" y="1106.8" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">документов и регистров; обновить</text>
+<text x="2835.0" y="1133.1999999999998" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">соответствия обмена на основную</text>
+<rect x="2550" y="1200" width="570" height="95" rx="12" fill="#eaf7ed" stroke="#263647" stroke-width="1.8" />
+<text x="2835.0" y="1241.1" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">Повторно найти ссылки на источники;</text>
+<text x="2835.0" y="1267.5" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">проверить сохранность данных и учётных итогов</text>
+<polygon points="2835.0,1390 2860,1415.0 2835.0,1440 2810,1415.0" fill="#ffffff" stroke="#263647" stroke-width="2" />
+<text x="2837.5" y="1351.46" text-anchor="middle" font-family="Arial" font-size="19" font-weight="normal" fill="#263647">Результат корректен?</text>
+<rect x="2550" y="1500" width="570" height="80" rx="12" fill="#eaf7ed" stroke="#263647" stroke-width="1.8" />
+<text x="2835.0" y="1533.6" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">Пометить все N−1 источников на удаление;</text>
+<text x="2835.0" y="1560.0" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">физически не удалять</text>
+<rect x="2550" y="1630" width="570" height="105" rx="12" fill="#eaf7ed" stroke="#263647" stroke-width="1.8" />
+<text x="2835.0" y="1662.8999999999999" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">Выполнить окончательный контроль;</text>
+<text x="2835.0" y="1689.3" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">записать подробности и успешный итог</text>
+<text x="2835.0" y="1715.6999999999998" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">внутри той же транзакции</text>
+<rect x="2550" y="1785" width="570" height="75" rx="12" fill="#eaf7ed" stroke="#263647" stroke-width="1.8" />
+<text x="2835.0" y="1829.3" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">Зафиксировать транзакцию</text>
+<polygon points="2835.0,1940 2860,1965.0 2835.0,1990 2810,1965.0" fill="#ffffff" stroke="#263647" stroke-width="2" />
+<text x="2835.0" y="1921.44" text-anchor="middle" font-family="Arial" font-size="16" font-weight="normal" fill="#263647">Фиксация подтверждена?</text>
+<rect x="2550" y="2070" width="570" height="85" rx="12" fill="#eaf7ed" stroke="#263647" stroke-width="1.8" />
+<text x="2835.0" y="2119.3" text-anchor="middle" font-family="Arial" font-size="20" font-weight="normal" fill="#263647">Вернуть SUCCESS; освободить защиту</text>
+<ellipse cx="2835.0" cy="2234.0" rx="12.0" ry="12.0" fill="#ffffff" stroke="#263647" stroke-width="2" />
+<circle cx="2835.0" cy="2234.0" r="7.5600000000000005" fill="#263647" />
+<rect x="2130" y="1280" width="305" height="145" rx="12" fill="#ffeded" stroke="#263647" stroke-width="1.8" />
+<text x="2282.5" y="1322.9799999999998" text-anchor="middle" font-family="Arial" font-size="18" font-weight="normal" fill="#263647">Откатить всю транзакцию;</text>
+<text x="2282.5" y="1346.7399999999998" text-anchor="middle" font-family="Arial" font-size="18" font-weight="normal" fill="#263647">после отката записать ERROR,</text>
+<text x="2282.5" y="1370.4999999999998" text-anchor="middle" font-family="Arial" font-size="18" font-weight="normal" fill="#263647">отменённые шаги и результат</text>
+<text x="2282.5" y="1394.2599999999998" text-anchor="middle" font-family="Arial" font-size="18" font-weight="normal" fill="#263647">отдельно от бизнес-транзакции</text>
+<polygon points="2278.0,1510 2303,1535.0 2278.0,1560 2253,1535.0" fill="#ffffff" stroke="#263647" stroke-width="2" />
+<text x="2275.0" y="1466.42" text-anchor="middle" font-family="Arial" font-size="19" font-weight="normal" fill="#263647">Откат и журнал</text>
+<text x="2275.0" y="1491.5" text-anchor="middle" font-family="Arial" font-size="19" font-weight="normal" fill="#263647">подтверждены?</text>
+<rect x="2130" y="1660" width="305" height="95" rx="12" fill="#ffeded" stroke="#263647" stroke-width="1.8" />
+<text x="2282.5" y="1702.06" text-anchor="middle" font-family="Arial" font-size="17" font-weight="normal" fill="#263647">Вернуть FAILED / ROLLBACK_OK;</text>
+<text x="2282.5" y="1724.5" text-anchor="middle" font-family="Arial" font-size="17" font-weight="normal" fill="#263647">освободить защиту</text>
+<ellipse cx="2279.0" cy="1824.0" rx="12.0" ry="12.0" fill="#ffffff" stroke="#263647" stroke-width="2" />
+<circle cx="2279.0" cy="1824.0" r="7.5600000000000005" fill="#263647" />
+<rect x="2130" y="2100" width="305" height="115" rx="12" fill="#ffeded" stroke="#263647" stroke-width="1.8" />
+<text x="2282.5" y="2127.98" text-anchor="middle" font-family="Arial" font-size="18" font-weight="normal" fill="#263647">Вернуть UNKNOWN /</text>
+<text x="2282.5" y="2151.7400000000002" text-anchor="middle" font-family="Arial" font-size="18" font-weight="normal" fill="#263647">LOG_FAILURE;</text>
+<text x="2282.5" y="2175.5" text-anchor="middle" font-family="Arial" font-size="18" font-weight="normal" fill="#263647">проверить состояние;</text>
+<text x="2282.5" y="2199.26" text-anchor="middle" font-family="Arial" font-size="18" font-weight="normal" fill="#263647">повторный перенос запрещён</text>
+<ellipse cx="2279.0" cy="2304.0" rx="12.0" ry="12.0" fill="#ffffff" stroke="#263647" stroke-width="2" />
+<circle cx="2279.0" cy="2304.0" r="7.5600000000000005" fill="#263647" />
+<text x="2275.0" y="833.4" text-anchor="middle" font-family="Arial" font-size="17" font-weight="normal" fill="#263647">Обработчик исключений</text>
+<text x="2275.0" y="855.84" text-anchor="middle" font-family="Arial" font-size="17" font-weight="normal" fill="#263647">Ошибка любого шага внутри</text>
+<text x="2275.0" y="878.28" text-anchor="middle" font-family="Arial" font-size="17" font-weight="normal" fill="#263647">транзакции → полный откат.</text>
+<text x="2275.0" y="900.72" text-anchor="middle" font-family="Arial" font-size="17" font-weight="normal" fill="#263647">Потеря связи / неизвестный исход</text>
+<text x="2275.0" y="923.16" text-anchor="middle" font-family="Arial" font-size="17" font-weight="normal" fill="#263647">→ UNKNOWN, без слепого повтора.</text>
+<rect x="60" y="2470" width="990" height="150" rx="4" fill="#eaf3ff" stroke="none" />
+<line x1="60" y1="2470" x2="60" y2="2620" stroke="#94a9c1" stroke-width="4" />
+<text x="74" y="2513.84" text-anchor="start" font-family="Arial" font-size="19" font-weight="normal" fill="#263647">УСЛОВИЯ ИДЕНТИЧНОСТИ</text>
+<text x="74" y="2538.92" text-anchor="start" font-family="Arial" font-size="19" font-weight="normal" fill="#263647">ЮЛ: проверенный ключ и отсутствие противоречий; разные названия требуют основания.</text>
+<text x="74" y="2564.0" text-anchor="start" font-family="Arial" font-size="19" font-weight="normal" fill="#263647">ФЛ: общий корректный номер у всей группы, точное полное ФИО, отсутствие</text>
+<text x="74" y="2589.08" text-anchor="start" font-family="Arial" font-size="19" font-weight="normal" fill="#263647">номера у других ФИО и принятое компанией правило допуска; иначе — блокировка.</text>
+<rect x="1100" y="2470" width="1050" height="150" rx="4" fill="#fff5da" stroke="none" />
+<line x1="1100" y1="2470" x2="1100" y2="2620" stroke="#94a9c1" stroke-width="4" />
+<text x="1114" y="2513.84" text-anchor="start" font-family="Arial" font-size="19" font-weight="normal" fill="#263647">ВЫБОР ОСНОВНОЙ И ПОЛНОТА АНАЛИЗА</text>
+<text x="1114" y="2538.92" text-anchor="start" font-family="Arial" font-size="19" font-weight="normal" fill="#263647">Проверять все N−1 источников для каждой возможной цели; приоритет Компания А —</text>
+<text x="1114" y="2564.0" text-anchor="start" font-family="Arial" font-size="19" font-weight="normal" fill="#263647">только при допустимости и однозначности. Неполное чтение, неподдержанные ссылки,</text>
+<text x="1114" y="2589.08" text-anchor="start" font-family="Arial" font-size="19" font-weight="normal" fill="#263647">неоднозначная личность / состав или отсутствие допустимой цели блокируют группу.</text>
+<rect x="2200" y="2470" width="1010" height="150" rx="4" fill="#f3f5f8" stroke="none" />
+<line x1="2200" y1="2470" x2="2200" y2="2620" stroke="#94a9c1" stroke-width="4" />
+<text x="2214" y="2513.84" text-anchor="start" font-family="Arial" font-size="19" font-weight="normal" fill="#263647">ОБОЗНАЧЕНИЯ И ЖУРНАЛ</text>
+<text x="2214" y="2538.92" text-anchor="start" font-family="Arial" font-size="19" font-weight="normal" fill="#263647">● / ◉ — начало / конец активности; ромб — выбор или объединение потока.</text>
+<text x="2214" y="2564.0" text-anchor="start" font-family="Arial" font-size="19" font-weight="normal" fill="#263647">[условие] — условие перехода; молния — обработчик исключений.</text>
+<text x="2214" y="2589.08" text-anchor="start" font-family="Arial" font-size="19" font-weight="normal" fill="#263647">Все этапы журналируются. ExecutePacket вызывает MergeGroup для каждой группы.</text>
+<rect x="513.0" y="487" width="56" height="27" rx="3" fill="white" />
+<text x="541" y="504" text-anchor="middle" font-family="Arial" font-size="18" fill="#263647">[да]</text>
+<rect x="372.0" y="414" width="66" height="27" rx="3" fill="white" />
+<text x="405" y="431" text-anchor="middle" font-family="Arial" font-size="18" fill="#263647">[нет]</text>
+<rect x="514.0" y="1118" width="56" height="27" rx="3" fill="white" />
+<text x="542" y="1135" text-anchor="middle" font-family="Arial" font-size="18" fill="#263647">[да]</text>
+<rect x="192.0" y="1043" width="66" height="27" rx="3" fill="white" />
+<text x="225" y="1060" text-anchor="middle" font-family="Arial" font-size="18" fill="#263647">[нет]</text>
+<rect x="117.0" y="1637" width="186" height="27" rx="3" fill="white" />
+<text x="210" y="1654" text-anchor="middle" font-family="Arial" font-size="18" fill="#263647">[есть блокировка]</text>
+<rect x="417.0" y="1710" width="176" height="50" rx="3" fill="white" />
+<text x="505" y="1727" text-anchor="middle" font-family="Arial" font-size="18" fill="#263647">[нет блокировки;</text>
+<text x="505" y="1750" text-anchor="middle" font-family="Arial" font-size="18" fill="#263647">нужен выбор]</text>
+<rect x="683.0" y="1693" width="236" height="50" rx="3" fill="white" />
+<text x="801" y="1710" text-anchor="middle" font-family="Arial" font-size="18" fill="#263647">[нет запретов</text>
+<text x="801" y="1733" text-anchor="middle" font-family="Arial" font-size="18" fill="#263647">и нерешённых вопросов]</text>
+<rect x="1532.0" y="504" width="56" height="27" rx="3" fill="white" />
+<text x="1560" y="521" text-anchor="middle" font-family="Arial" font-size="18" fill="#263647">[да]</text>
+<rect x="1355.0" y="425" width="66" height="27" rx="3" fill="white" />
+<text x="1388" y="442" text-anchor="middle" font-family="Arial" font-size="18" fill="#263647">[нет]</text>
+<rect x="1352.0" y="753" width="66" height="27" rx="3" fill="white" />
+<text x="1385" y="770" text-anchor="middle" font-family="Arial" font-size="18" fill="#263647">[нет]</text>
+<rect x="1532.0" y="868" width="56" height="27" rx="3" fill="white" />
+<text x="1560" y="885" text-anchor="middle" font-family="Arial" font-size="18" fill="#263647">[да]</text>
+<rect x="1787.0" y="957" width="66" height="27" rx="3" fill="white" />
+<text x="1820" y="974" text-anchor="middle" font-family="Arial" font-size="18" fill="#263647">[нет]</text>
+<rect x="1532.0" y="1038" width="56" height="27" rx="3" fill="white" />
+<text x="1560" y="1055" text-anchor="middle" font-family="Arial" font-size="18" fill="#263647">[да]</text>
+<rect x="1347.0" y="1433" width="66" height="27" rx="3" fill="white" />
+<text x="1380" y="1450" text-anchor="middle" font-family="Arial" font-size="18" fill="#263647">[нет]</text>
+<rect x="1061.0" y="1239" width="146" height="27" rx="3" fill="white" />
+<text x="1134" y="1256" text-anchor="middle" font-family="Arial" font-size="18" fill="#a93333">Отказ журнала</text>
+<rect x="1532.0" y="1563" width="56" height="27" rx="3" fill="white" />
+<text x="1560" y="1580" text-anchor="middle" font-family="Arial" font-size="18" fill="#263647">[да]</text>
+<rect x="1283.0" y="1727" width="166" height="27" rx="3" fill="white" />
+<text x="1366" y="1744" text-anchor="middle" font-family="Arial" font-size="18" fill="#263647">[отказ / откат]</text>
+<rect x="1774.0" y="1727" width="86" height="27" rx="3" fill="white" />
+<text x="1817" y="1744" text-anchor="middle" font-family="Arial" font-size="18" fill="#263647">[успех]</text>
+<rect x="2527.0" y="431" width="66" height="27" rx="3" fill="white" />
+<text x="2560" y="448" text-anchor="middle" font-family="Arial" font-size="18" fill="#263647">[нет]</text>
+<rect x="2757.0" y="506" width="56" height="27" rx="3" fill="white" />
+<text x="2785" y="523" text-anchor="middle" font-family="Arial" font-size="18" fill="#263647">[да]</text>
+<rect x="2844.0" y="1457" width="56" height="27" rx="3" fill="white" />
+<text x="2872" y="1474" text-anchor="middle" font-family="Arial" font-size="18" fill="#263647">[да]</text>
+<rect x="2597.0" y="1383" width="66" height="27" rx="3" fill="white" />
+<text x="2630" y="1400" text-anchor="middle" font-family="Arial" font-size="18" fill="#263647">[нет]</text>
+<rect x="2844.0" y="2014" width="56" height="27" rx="3" fill="white" />
+<text x="2872" y="2031" text-anchor="middle" font-family="Arial" font-size="18" fill="#263647">[да]</text>
+<rect x="2287.0" y="1592" width="56" height="27" rx="3" fill="white" />
+<text x="2315" y="1609" text-anchor="middle" font-family="Arial" font-size="18" fill="#263647">[да]</text>
+<rect x="2117.0" y="1518" width="66" height="27" rx="3" fill="white" />
+<text x="2150" y="1535" text-anchor="middle" font-family="Arial" font-size="18" fill="#263647">[нет]</text>
+<rect x="2512.0" y="1935" width="236" height="27" rx="3" fill="white" />
+<text x="2630" y="1952" text-anchor="middle" font-family="Arial" font-size="18" fill="#263647">[нет / связь потеряна]</text>
+</svg>

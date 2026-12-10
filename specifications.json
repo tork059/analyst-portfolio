@@ -1,0 +1,95 @@
+[
+  {
+    "topic": "advance-invoices",
+    "url": "https://docs.google.com/document/d/1KfPoKZwu36gA0dALsxPerFo646UAG16Kfk907TfOZWc",
+    "tasks": [
+      "TASK-058"
+    ]
+  },
+  {
+    "topic": "counterparty-dedup-accounting",
+    "url": "https://docs.google.com/document/d/1_M8HLlJGaVfxYye2TzrETaz-vrJ-s44wBJ2Icg85sns",
+    "tasks": [
+      "TASK-043"
+    ]
+  },
+  {
+    "topic": "safe-object-deletion",
+    "url": "https://docs.google.com/document/d/1EPoTL1curyDgx_eShDN53Avbp46pL_2_2fvLkX0871Q",
+    "tasks": [
+      "TASK-030"
+    ]
+  },
+  {
+    "topic": "sber-api-estimate",
+    "url": "https://docs.google.com/document/d/1c5WmewXsFvAHZzul7XZDYddLiju36gFWgGgh1O0Ro-k",
+    "tasks": [
+      "TASK-064",
+      "TASK-012"
+    ]
+  },
+  {
+    "topic": "messenger-comparison",
+    "url": "https://docs.google.com/document/d/1bI31hnOtkp3V8mRdBlLEyEQJdxx5DXxyoRbc9s-Fi0Q",
+    "tasks": [
+      "TASK-045"
+    ]
+  },
+  {
+    "topic": "counterparty-dedup-trade",
+    "url": "https://docs.google.com/document/d/14dOYZckx3xghH6YrJKzYL7uzmeKsfegVLEl9V2UXwb4",
+    "tasks": [
+      "TASK-029"
+    ]
+  },
+  {
+    "topic": "scheduled-jobs-audit",
+    "url": "https://docs.google.com/document/d/1BbyX-Lfrnu70mlmtOpzhBkNxZlh3VT9mu-1fjjPn028",
+    "tasks": [
+      "TASK-065",
+      "TASK-028"
+    ]
+  },
+  {
+    "topic": "bank-api-integration-2024",
+    "url": "https://docs.google.com/document/d/1kx_A631qSs2_o7sRPW-ryONXeLMK8QzaFEnBPyzeCPc",
+    "tasks": [
+      "TASK-066"
+    ]
+  },
+  {
+    "topic": "llm-crm-integration",
+    "url": "https://docs.google.com/document/d/1Bu8gUQKrs3ovKrEzpr8iUahBTXhq4viCJ0WXT2TyAP8",
+    "tasks": [
+      "TASK-067"
+    ]
+  },
+  {
+    "topic": "esia-ebs-integration",
+    "url": "https://docs.google.com/document/d/1sJyxgAayZOaimOl30A5jmv7XfbxnVuLAF4P52Ol60lo",
+    "tasks": [
+      "TASK-068"
+    ]
+  },
+  {
+    "topic": "whatsapp-1c-integration",
+    "url": "https://docs.google.com/document/d/1hgLqEbfzISG9wPDadC9iL_omTPX-PV0ZlDpnYpiRaLU",
+    "tasks": [
+      "TASK-069"
+    ]
+  },
+  {
+    "topic": "mfo-data-integration",
+    "url": "https://docs.google.com/document/d/1eU85AmRbM1hoWIwvO10EEIpUMDFIBB5X0t-KVOHMbpY",
+    "tasks": [
+      "TASK-070"
+    ]
+  },
+  {
+    "topic": "pledge-registry-integration",
+    "url": "https://docs.google.com/document/d/1KBHztDeChsc7nsPVt7OXSyGYzzf9lGT1la-GVlt7rCE",
+    "tasks": [
+      "TASK-071"
+    ]
+  }
+]

@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Автоматизация бухгалтерии Компания А–Компания Б</title>
+
+
+
+<style>
+:root{
+  --brand:#31797b;
+  --brand-ink:#1f5354;
+  --brand-soft:#e6f0f0;
+  --bg:#f5f7f7;
+  --surface:#ffffff;
+  --text:#1a2424;
+  --muted:#5a6a6a;
+  --line:#d8e2e2;
+  --ok:#2e7d4f; --ok-soft:#e5f2ea;
+  --warn:#a86a12; --warn-soft:#fbf0dc;
+  --crit:#b23a2a; --crit-soft:#f8e4e0;
+  --idle:#6b7878; --idle-soft:#eceff0;
+  --font:"Golos Text", "Segoe UI", Roboto, Arial, sans-serif;
+  --mono:"JetBrains Mono", Consolas, "Courier New", monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --brand:#5fb0b2; --brand-ink:#9fd3d4; --brand-soft:#17302f;
+    --bg:#0e1515; --surface:#141f1f; --text:#e2ecec; --muted:#98a9a9; --line:#26393a;
+    --ok:#6cc08f; --ok-soft:#15291f; --warn:#e0a54a; --warn-soft:#2d2313;
+    --crit:#ea8574; --crit-soft:#321915; --idle:#9aa8a8; --idle-soft:#1d2828;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --brand:#5fb0b2; --brand-ink:#9fd3d4; --brand-soft:#17302f;
+  --bg:#0e1515; --surface:#141f1f; --text:#e2ecec; --muted:#98a9a9; --line:#26393a;
+  --ok:#6cc08f; --ok-soft:#15291f; --warn:#e0a54a; --warn-soft:#2d2313;
+  --crit:#ea8574; --crit-soft:#321915; --idle:#9aa8a8; --idle-soft:#1d2828;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:var(--font);font-size:15px;line-height:1.55;margin:0}
+a{color:var(--brand)}
+.topbar{background:var(--brand);color:#fff}
+.topbar-in{max-width:1180px;margin:0 auto;padding-block:14px;padding-inline:16px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.mark{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.14em;font-size:14px}
+.mark i{width:14px;height:14px;border:3px solid #fff;display:inline-block}
+.topbar .meta{font-size:13px;opacity:.9;display:flex;gap:18px;flex-wrap:wrap}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:16px;padding-block:28px 64px;display:grid;grid-template-columns:220px minmax(0,1fr);gap:40px}
+nav.toc{position:sticky;top:calc(env(safe-area-inset-top,0px) + 20px);align-self:start;font-size:14px}
+nav.toc p{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin:0 0 10px}
+nav.toc ol{list-style:none;margin:0;padding:0;display:grid;gap:2px;border-left:2px solid var(--line)}
+nav.toc a{display:block;padding:5px 12px;color:var(--text);text-decoration:none;margin-left:-2px;border-left:2px solid transparent}
+nav.toc a:hover,nav.toc a:focus-visible{border-left-color:var(--brand);color:var(--brand);outline:none}
+main{min-width:0;display:grid;gap:44px}
+header.hero{display:grid;gap:14px;border-bottom:1px solid var(--line);padding-bottom:28px}
+.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--brand);font-weight:600}
+h1{font-size:34px;line-height:1.15;margin:0;text-wrap:balance;font-weight:700;max-width:22ch}
+h2{font-size:22px;margin:0;text-wrap:balance;font-weight:700}
+h3{font-size:16px;margin:0;font-weight:600}
+.lead{font-size:17px;color:var(--muted);max-width:68ch;margin:0}
+.passport{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.passport div{background:var(--surface);padding:12px 14px}
+.passport dt{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.passport dd{margin:4px 0 0;font-weight:600;font-size:14px}
+section{display:grid;gap:16px;scroll-margin-top:20px}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--brand);padding-bottom:8px}
+.sec-head .code{font-family:var(--mono);color:var(--brand);font-size:13px;margin-right:10px}
+.upd{font-size:12px;color:var(--muted);font-family:var(--mono);white-space:nowrap}
+p{margin:0;max-width:72ch}
+.panel{background:var(--surface);border:1px solid var(--line);padding:18px 20px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+ul.clean{margin:0;padding-left:18px;display:grid;gap:6px}
+.tbl{overflow-x:auto;border:1px solid var(--line);background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th{text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);font-weight:600;background:var(--brand-soft);padding:9px 12px;white-space:nowrap}
+td{padding:10px 12px;border-top:1px solid var(--line);vertical-align:top}
+td.id{font-family:var(--mono);color:var(--brand);white-space:nowrap}
+td.nw{white-space:nowrap}
+.pill{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:2px;white-space:nowrap;border:1px solid transparent}
+.s-work{background:var(--brand-soft);color:var(--brand-ink);border-color:var(--brand)}
+.s-ok{background:var(--ok-soft);color:var(--ok)}
+.s-wait{background:var(--warn-soft);color:var(--warn)}
+.s-idle{background:var(--idle-soft);color:var(--idle)}
+.s-crit{background:var(--crit-soft);color:var(--crit)}
+.p-crit{color:var(--crit);font-weight:600}
+.p-high{color:var(--warn);font-weight:600}
+.p-mid{color:var(--muted);font-weight:600}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--muted);align-items:center}
+/* streams */
+.streams{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.stream{background:var(--surface);border:1px solid var(--line);padding:14px;display:grid;gap:8px;align-content:start}
+.stream.active{border:2px solid var(--brand);padding:13px}
+.stream .code{font-family:var(--mono);font-size:13px;color:var(--brand)}
+.stream h3{font-size:15px;line-height:1.3}
+.stream .pts{font-size:12px;color:var(--muted);line-height:1.4}
+.bar{height:6px;background:var(--idle-soft)}
+.bar b{display:block;height:100%;background:var(--brand)}
+.stream .pct{font-size:12px;color:var(--muted)}
+/* gantt */
+.gantt{overflow-x:auto;border:1px solid var(--line);background:var(--surface)}
+.g-in{min-width:760px;position:relative;padding-bottom:8px}
+.g-row{display:grid;grid-template-columns:230px 1fr;align-items:center;min-height:34px;border-top:1px solid var(--line)}
+.g-row.g-head{border-top:0;min-height:30px;background:var(--brand-soft)}
+.g-row.g-group .g-label{font-weight:700;color:var(--brand-ink)}
+.g-label{padding:6px 12px;font-size:13px;line-height:1.3}
+.g-label .c{font-family:var(--mono);color:var(--brand);margin-right:6px;font-size:12px}
+.g-track{position:relative;height:100%;min-height:34px}
+.g-month{position:absolute;top:0;bottom:0;font-size:11px;color:var(--muted);padding:8px 6px;border-left:1px solid var(--line);text-transform:uppercase;letter-spacing:.06em;white-space:nowrap}
+.g-bar{position:absolute;top:9px;height:16px;background:var(--brand);opacity:.9}
+.g-bar.plan{background:transparent;border:1.5px dashed var(--brand);opacity:1}
+.g-bar.done{background:var(--ok)}
+.g-ms{position:absolute;top:10px;width:14px;height:14px;background:var(--crit);transform:translateX(-7px) rotate(45deg)}
+.g-grid{position:absolute;top:30px;bottom:0;left:230px;right:0;pointer-events:none}
+.g-grid span{position:absolute;top:0;bottom:0;border-left:1px dashed var(--line)}
+.g-today{position:absolute;top:0;bottom:0;border-left:2px solid var(--crit)}
+.g-today em{position:absolute;top:-1px;left:4px;font-style:normal;font-size:10px;font-weight:700;color:var(--crit);text-transform:uppercase;letter-spacing:.06em;background:var(--surface);padding:0 3px}
+/* flow */
+.flow{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:10px;align-items:stretch}
+.node{background:var(--surface);border:1px solid var(--line);padding:12px 14px;display:grid;gap:4px;align-content:start}
+.node b{font-size:14px}
+.node small{color:var(--muted);font-size:12px;line-height:1.4}
+.node.hub{border-color:var(--brand);background:var(--brand-soft)}
+.arrow{display:flex;align-items:center;color:var(--brand);font-weight:700;font-size:20px}
+.note{border-left:3px solid var(--warn);background:var(--warn-soft);padding:10px 14px;font-size:14px}
+.note.info{border-left-color:var(--brand);background:var(--brand-soft)}
+.fact{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14px}
+.fact dt{font-family:var(--mono);color:var(--brand);font-size:12px;padding-top:2px}
+.fact dd{margin:0}
+code{font-family:var(--mono);font-size:.9em;background:var(--brand-soft);padding:1px 4px}
+footer{font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
+@media (max-width:980px){
+  .wrap{grid-template-columns:1fr;gap:24px}
+  nav.toc{position:static}
+  nav.toc ol{grid-template-columns:repeat(2,minmax(0,1fr));border-left:0}
+  .streams{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .passport{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:640px){
+  h1{font-size:26px}
+  .grid2,.streams{grid-template-columns:1fr}
+  .flow{grid-template-columns:1fr}
+  .arrow{justify-content:center;transform:rotate(90deg)}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+html{scroll-behavior:smooth}
+</style><style>.portfolio-notice{display:flex!important;gap:18px!important;align-items:center!important;flex-wrap:wrap!important;padding:12px 24px!important;background:#143f37!important;color:#fff!important;font:13px/1.5 system-ui!important;position:relative!important;z-index:2!important;margin:0!important}.portfolio-notice a{color:#fff!important;font-weight:650!important;text-decoration:underline!important}.portfolio-notice span{color:#deeee8!important}</style><link rel="stylesheet" href="/analyst-portfolio/assets/analyst.css"><script src="/analyst-portfolio/assets/portfolio-ui.js" defer></script><link rel="icon" type="image/svg+xml" href="/analyst-portfolio/assets/favicon.svg"></head><body class="portfolio-report">
+
+<div class="site-header"><div class="site-container header-inner"><a class="site-brand" href="/analyst-portfolio/" aria-label="Портфолио аналитика — главная"><span class="brand-symbol"><svg class="ui-icon " viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Z"></path><path d="m3 12 9 5 9-5M3 16l9 5 9-5"></path></svg></span><span>Бизнес и системы<span class="brand-sub">ПОРТФОЛИО АНАЛИТИКА</span></span></a><button type="button" class="menu-toggle" aria-label="Открыть навигацию" aria-expanded="false" aria-controls="site-navigation"><svg class="ui-icon " viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg></button><nav class="site-navigation" id="site-navigation" aria-label="Основная навигация"><a href="/analyst-portfolio/#achievements-title">Результаты</a><a href="/analyst-portfolio/#cases">Кейсы</a><a href="/analyst-portfolio/#approach">Подход</a><a href="/analyst-portfolio/#documents">Материалы</a><a class="nav-backlog" href="/analyst-portfolio/backlog/">Открыть бэклог</a></nav></div></div><aside class="portfolio-notice"><a href="/analyst-portfolio/">Портфолио аналитика</a><span>Обезличенный кейс · идентификаторы и примеры заменены. Подтверждённые результаты и ограничения сохранены.</span></aside><div class="topbar">
+  <div class="topbar-in">
+    <div class="mark"><i></i>Компания Б · ПРОЕКТНЫЙ ОФИС</div>
+    <div class="meta">
+      <span>Версия <b id="docVer">0.23</b></span>
+      <span>Обновлено <b id="docUpd">09.12.2026</b></span>
+      <span>Статус: <b>Частично внедрено · развитие</b></span>
+      
+      
+      
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <nav class="toc" aria-label="Содержание">
+    <p>Содержание</p>
+    <ol>
+      <li><a href="#passport">Паспорт проекта</a></li>
+      <li><a href="#results">Результаты</a></li><li><a href="#streams">Направления</a></li>
+      <li><a href="#roadmap">Дорожная карта</a></li>
+      <li><a href="#registry">Оставшиеся работы</a></li>
+      <li><a href="#n1">Обмен УТ БП</a></li>
+      <li><a href="#exchange-audit">Аудит обмена</a></li>
+      <li><a href="#questions">Открытые вопросы</a></li>
+      <li><a href="#decisions">Журнал решений</a></li>
+      <li><a href="#risks">Риски</a></li>
+      <li><a href="#landscape">ИТ-ландшафт</a></li>
+      <li><a href="#completed">Закрытые работы</a></li>
+    </ol>
+  </nav>
+
+  <main>
+    <header class="hero" id="passport">
+      <div class="eyebrow">Проект автоматизации · ООО «Компания А» / ООО «Компания Б»</div>
+      <h1>Автоматизация бухгалтерского учёта в 1С</h1>
+      <p class="lead">Автоматизированы обмен УТ → БП, расчёт движений и остатков двух баз, обработка расхождений и ключевые сценарии банковской загрузки. Устранены дубли контрагентов. Первичные документы, профилактика новых дублей и прямое банковское взаимодействие продолжают развиваться отдельно.</p>
+      <dl class="passport">
+        <div><dt>Инвестор</dt><dd>ООО «Компания Б»</dd></div>
+        <div><dt>Ключевой пользователь</dt><dd>Сотрудник 812023</dd></div>
+        <div><dt>Период</dt><dd>С сентября 2026 · срез 09.12.2026</dd></div>
+        <div><dt>Текущий фокус</dt><dd>Первичные документы и качество НСИ</dd></div>
+        <div><dt>Руководитель проекта</dt><dd>Сотрудник 799806</dd></div>
+        <div><dt>Администратор 1С</dt><dd>уточняется</dd></div>
+        <div><dt>Разработчик обмена</dt><dd>Подрядчик (подрядчик)</dd></div>
+        <div><dt>Следующий шаг</dt><dd>УКД/УПД, основная карточка и счета-фактуры на аванс</dd></div>
+      </dl>
+      <div class="grid2">
+        <div class="panel">
+          <h3>Цели</h3>
+          <ul class="clean" style="margin-top:8px">
+            <li>Данные попадают в бухгалтерскую базу автоматически, без ручной выгрузки и двойного ввода.</li>
+            <li>Первичные документы соответствуют законодательству: счета-фактуры на аванс, адреса обособленных подразделений.</li>
+            <li>Банковские выписки и платёжные поручения обрабатываются без ручного переноса данных.</li>
+            <li>Закрытый период защищён от изменений, отчёты (акт сверки, ОСВ) сходятся с учётом.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Границы и ограничения</h3>
+          <ul class="clean" style="margin-top:8px">
+            <li>Основная база остаётся на УТ 10.3, переход на УТ 11 не рассматривается.</li>
+            <li>УТ 10.3 снята с поддержки 1С (с апреля 2024): изменения законодательства вносятся силами проекта.</li>
+            <li>Любые изменения обмена сначала проверяются на копиях баз.</li>
+            <li>Сроки ориентировочные, уточняются по итогам обследования каждого направления.</li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <section id="results"><div class="sec-head"><h2>Что уже изменилось</h2><span class="upd">обновлено 09.12.2026</span></div><div class="grid2"><div class="panel"><h3>Автоматический обмен</h3><p>Результаты аудита доведены до внедрения новых регламентных и фоновых заданий. Обмен УТ → БП выполняется без ручного запуска.</p></div><div class="panel"><h3>6 специалистов освобождены от рутины</h3><p>Общий результат автоматизации бизнес-процессов — освобождение шести специалистов от рутинных операций. Пример одного процесса: расчёт движений средств и товарных остатков в двух базах, сверка и принятие решений автоматизированы для трёх специалистов.</p></div><div class="panel"><h3>500 тыс. ликвидированных дублей УТ</h3><p>Ликвидированы дубли контрагентов, накопившиеся с 2016 года. Используемые связи и данные закрытого периода защищены.</p></div><div class="panel"><h3>550 дублей БП</h3><p>Удалены дубли по ИНН + КПП. Сложные используемые записи сохранены для отдельного разбора.</p></div></div><p class="note">Срез на 09.12.2026. Основа — журналы закрытых задач. Итоги обмена подтверждены руководителем проекта; общий результат автоматизации — шесть специалистов, освобождённых от рутины, — уточнён 11.12.2026. Сокращение длительности процесса подтверждено качественно; замер в часах не указан.</p></section>
+<section id="streams"><div class="sec-head"><h2>Направления работ</h2><span class="upd">обновлено 09.12.2026</span></div><div class="streams"><div class="stream"><h3>Обмен УТ → БП</h3><span class="pill s-ok">Внедрено</span><p>Аудит, целевая схема и автоматический запуск выполнены. Дополнительные права и уведомления остаются в бэклоге.</p></div><div class="stream"><h3>Движения, остатки и расхождения</h3><span class="pill s-ok">Внедрено</span><p>Автоматические расчёты и решения, формирование списаний с ограничениями по дате и сумме.</p></div><div class="stream"><h3>Банковские документы</h3><span class="pill s-work">Частично внедрено</span><p>НДС, подотчётные выплаты, эквайринг и QR реализованы. SberAPI и заявки на расходование средств не завершены.</p></div><div class="stream"><h3>Качество контрагентов</h3><span class="pill s-ok">Основной объём выполнен</span><p>Обработаны карточки УТ, удалены 550 дублей БП. Основная карточка в разработке; универсальный интерфейс БП в бэклоге.</p></div><div class="stream"><h3>Первичные документы и НДС</h3><span class="pill s-work">В разработке / плане</span><p>УКД/УПД и вид контрагента «Склад» — в разработке. Счёт-фактура на аванс — в плане; исследования завершены.</p></div><div class="stream"><h3>Контроль учёта и отчётность</h3><span class="pill s-work">Частично выполнено</span><p>Диагностика актов сверки и тестирование отчёта продаж закрыты. Запрет изменения закрытого периода остаётся в плане.</p></div></div><p class="note">Статусы показывают подтверждённое состояние. Проценты готовности не рассчитываются: объём направлений различается.</p></section>
+
+    <section id="roadmap"><div class="sec-head"><h2>Дорожная карта: факт и оставшиеся работы</h2><span class="upd">обновлено 09.12.2026</span></div><div class="tbl"><table><thead><tr><th>Дата / этап</th><th>Работа</th><th>Состояние</th></tr></thead><tbody><tr><td>05–14.10.2026</td><td>Обследование и аудит правил обмена</td><td>Завершено</td></tr><tr><td>29.10.2026</td><td>Целевая схема и требования к обмену; автоматическая сверка двух баз</td><td>Завершено</td></tr><tr><td>02.11.2026</td><td>Доработка обработки расхождений и списаний</td><td>Передано в работу бухгалтерии</td></tr><tr><td>16.11.2026</td><td>Очистка дублей в БП</td><td>Удалено 550 дублей</td></tr><tr><td>09.12.2026</td><td>НДС, подотчётные выплаты, QR; основная обработка дублей УТ</td><td>Протестировано и закрыто</td></tr><tr><td>На 09.12.2026</td><td>Автоматический обмен УТ → БП</td><td>Внедрение подтверждено руководителем проекта</td></tr><tr><td>Следующий этап</td><td>Основная карточка, УКД/УПД и вид «Склад»</td><td>В разработке; в бэклоге срок 31.12.2026</td></tr><tr><td>Следующий этап</td><td>Счёт-фактура на аванс, SberAPI, запрет изменения периода</td><td>Запланировано; дата запуска не подтверждена</td></tr></tbody></table></div><p class="note">Прежний прогноз до мая 2027 заменён фактическими вехами. Для автоматического обмена указана дата подтверждения результата, а не неподтверждённая дата запуска.</p></section>
+
+    <section id="registry"><div class="sec-head"><h2>Оставшиеся работы</h2><span class="upd">обновлено 09.12.2026</span></div><div class="tbl"><table><thead><tr><th>Работа</th><th>Статус</th><th>Граница результата</th></tr></thead><tbody><tr><td><a href="/analyst-portfolio/backlog/#TASK-051" target="_blank" rel="noopener">Признак "ОсновнойКонтргаент" в карточках</a></td><td>В разработке</td><td>Состояние и состав оставшихся работ — по актуальной карточке бэклога.</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-057" target="_blank" rel="noopener">Бухгалтерия. Универсальная обработка дублей</a></td><td>Бэклог</td><td>Основная очистка БП завершена; постоянный пользовательский интерфейс — отдельная работа.</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-058" target="_blank" rel="noopener">Создать документ \Счет-фактура на аванс\</a></td><td>Запланировано</td><td>Аналитические предпосылки закрыты; формирование документа не внедрено.</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-059" target="_blank" rel="noopener">УКД|УПД. Доработать заполнение обособленных подразделений</a></td><td>В разработке</td><td>Состояние и состав оставшихся работ — по актуальной карточке бэклога.</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-060" target="_blank" rel="noopener">УПД. Доработать заполнение ПП и счетов-фактуры</a></td><td>В работе</td><td>Состояние и состав оставшихся работ — по актуальной карточке бэклога.</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-063" target="_blank" rel="noopener">Добавить вид контрагента = \Склад\</a></td><td>В разработке</td><td>Состояние и состав оставшихся работ — по актуальной карточке бэклога.</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-012" target="_blank" rel="noopener">SberAPI. Выписки банка и платежные поручения</a></td><td>Запланировано</td><td>Есть экономическая оценка, запуск прямого обмена с банком не подтверждён.</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-013" target="_blank" rel="noopener">Настроить запрет правки закрытого периода</a></td><td>Запланировано</td><td>Состояние и состав оставшихся работ — по актуальной карточке бэклога.</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-046" target="_blank" rel="noopener">Автоматизация оформления заявки на расходование средств</a></td><td>Запланировано</td><td>Состояние и состав оставшихся работ — по актуальной карточке бэклога.</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-047" target="_blank" rel="noopener">Перехватить задачу "Документ "платежная ведомость" и список для загрузки ПП"</a></td><td>Запланировано</td><td>Состояние и состав оставшихся работ — по актуальной карточке бэклога.</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-050" target="_blank" rel="noopener">КорректировкаДолга. Транзакции под отчет</a></td><td>Запланировано</td><td>Состояние и состав оставшихся работ — по актуальной карточке бэклога.</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-006" target="_blank" rel="noopener">Настроить автозапуск обмена, права и уведомления</a></td><td>Бэклог</td><td>Обмен уже автоматизирован по подтверждению руководителя проекта; карточка остаётся открытой для сверки объёма дополнительных прав, журнала и уведомлений.</td></tr></tbody></table></div></section>
+
+    <section id="n1"><div class="sec-head"><h2>Обмен УТ → БП: внедрённое решение</h2><span class="upd">обновлено 09.12.2026</span></div><div class="note"><b>Направление завершено.</b> После аудита выявлены слабые стороны, оптимизирован процесс и внедрён автоматический обмен через новые регламентные и фоновые задания. Ручной запуск обмена больше не требуется.</div><div class="flow" role="img" aria-label="УТ: данные и правила; регламентное и фоновое выполнение; автоматическая загрузка в БП"><div class="node"><b>УТ 10.3</b><small>Данные по согласованному составу и правилам преобразования.</small></div><div class="arrow">→</div><div class="node hub"><b>Регламентные и фоновые задания</b><small>Автоматическое выполнение операций обмена.</small></div><div class="arrow">→</div><div class="node"><b>БП 3.0</b><small>Загрузка данных для бухгалтерского учёта обеих организаций.</small></div></div><div class="tbl"><table><thead><tr><th>Этап</th><th>Результат</th><th>Подтверждение</th></tr></thead><tbody><tr><td>Обследование и аудит</td><td>Изучены обработка, правила, фильтры и зависимости</td><td><a href="/analyst-portfolio/backlog/#TASK-001" target="_blank" rel="noopener">Обследовать текущую выгрузку УТ БП</a> · <a href="/analyst-portfolio/backlog/#TASK-002" target="_blank" rel="noopener">Разобрать правила обмена от Подрядчик</a> · <a href="/analyst-portfolio/backlog/#TASK-009" target="_blank" rel="noopener">Получить ответы бухгалтерии и Подрядчик по обмену</a></td></tr><tr><td>Целевая схема и требования</td><td>Согласованы и реализованы необходимые изменения</td><td><a href="/analyst-portfolio/backlog/#TASK-003" target="_blank" rel="noopener">Согласовать целевую схему обмена с бухгалтерией</a> · <a href="/analyst-portfolio/backlog/#TASK-004" target="_blank" rel="noopener">Написать ТЗ Подрядчик на доработку обмена</a></td></tr><tr><td>Автоматическое выполнение</td><td>Внедрены новые регламентные и фоновые задания</td><td>Подтверждение руководителя проекта, 09.12.2026</td></tr><tr><td>Развитие контроля</td><td>Дополнительные права и уведомления учитываются отдельно</td><td><a href="/analyst-portfolio/backlog/#TASK-006" target="_blank" rel="noopener">Настроить автозапуск обмена, права и уведомления</a></td></tr></tbody></table></div></section>
+
+
+    <section id="exchange-audit">
+      <div class="sec-head"><h2>Аудит обработки и правил обмена УТ → БП</h2><span class="upd">исходный аудит 07.10.2026</span></div>
+      <div class="note">Аудит описывает исходную обработку на 07.10.2026. На его основе доработки выполнены, обмен автоматизирован. Текущее состояние показано в разделе «Обмен УТ → БП»; рекомендации ниже сохранены как история обследования.</div><div class="grid2">
+        <div class="panel">
+          <h3>Что проверено</h3>
+          <ul class="clean" style="margin-top:10px">
+            <li>Актуальная внешняя обработка «Выгрузка Унифицированный обмен от 01.09.2026.epf» и используемые ею правила «ПравилаОбменаТекст30».</li>
+            <li>Переданный отдельно XML совпадает со встроенным в EPF комплектом правил этой версии обработки.</li>
+            <li>Разобраны уровни логики: форма обработки, правила конвертации, алгоритмы, фильтры, жестко заданные бухгалтерские значения и кастомные зависимости УТ.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Ключевой вывод</h3>
+          <p style="margin-top:10px">Обмен существенно зависит от исторически накопленных кастомных правил. В XML определено 86 правил конвертации объектов, в том числе 22 документных правила. При этом 13 правил раздела выбора данных помечены как отключенные, а фактический набор выгружаемых объектов формируется через пользовательские отметки в обработке.</p>
+        </div>
+      </div>
+      <div class="panel">
+        <h3>Исторические выводы аудита</h3>
+        <ul class="clean" style="margin-top:10px">
+          <li>Зафиксировать реальный профиль двухнедельного запуска: какие правила отмечаются бухгалтером и какие фильтры используются.</li>
+          <li>Отделить действующие бизнес-исключения от устаревшего и закомментированного кода.</li>
+          <li>Убрать из правил жесткие привязки там, где их можно заменить на настройки, и отдельно проверить зависимости от реквизитов ДВК_*, Компания А_* и ит*.</li>
+          <li>Перед изменением механизма обмена сохранить контрольный набор документов и результаты загрузки в БП для сравнения «до / после».</li>
+        </ul>
+        <p style="margin-top:14px"><a href="audit.html" target="_blank" rel="noopener"><b>Открыть полный аудит обработки и правил обмена →</b></a></p>
+        <p style="margin-top:6px;font-size:13px;color:var(--muted)">Полная версия открывается как отдельная страница проекта. Отдельная кнопка скачивания файла не предусмотрена.</p>
+      </div>
+    </section>
+
+    <section id="questions"><div class="sec-head"><h2>Вопросы для следующего этапа</h2><span class="upd">обновлено 09.12.2026</span></div><div class="tbl"><table><thead><tr><th>Вопрос</th><th>Зачем нужен ответ</th><th>Состояние</th></tr></thead><tbody><tr><td>Какой дополнительный объём прав и уведомлений остался после автоматизации обмена?</td><td>Разделить уже внедрённый процесс и открытый объём карточки</td><td><a href="/analyst-portfolio/backlog/#TASK-006" target="_blank" rel="noopener">Настроить автозапуск обмена, права и уведомления</a></td></tr><tr><td>Когда подключать прямой обмен с банком и кто согласует бюджет?</td><td>Отделить исправленную банковскую загрузку от внедрения SberAPI</td><td><a href="/analyst-portfolio/backlog/#TASK-012" target="_blank" rel="noopener">SberAPI. Выписки банка и платежные поручения</a> · <a href="/analyst-portfolio/backlog/#TASK-046" target="_blank" rel="noopener">Автоматизация оформления заявки на расходование средств</a></td></tr><tr><td>Как принимаются УКД/УПД, основная карточка и счета-фактуры на аванс?</td><td>Завершить первичные документы и профилактику дублей</td><td><a href="/analyst-portfolio/backlog/#TASK-051" target="_blank" rel="noopener">Признак "ОсновнойКонтргаент" в карточках</a> · <a href="/analyst-portfolio/backlog/#TASK-058" target="_blank" rel="noopener">Создать документ \Счет-фактура на аванс\</a> · <a href="/analyst-portfolio/backlog/#TASK-059" target="_blank" rel="noopener">УКД|УПД. Доработать заполнение обособленных подразделений</a> · <a href="/analyst-portfolio/backlog/#TASK-060" target="_blank" rel="noopener">УПД. Доработать заполнение ПП и счетов-фактуры</a> · <a href="/analyst-portfolio/backlog/#TASK-063" target="_blank" rel="noopener">Добавить вид контрагента = \Склад\</a></td></tr><tr><td>Как фиксировать постоянный регламент качества НСИ и запрет изменения периода?</td><td>Закрепить эксплуатационный контроль</td><td><a href="/analyst-portfolio/backlog/#TASK-057" target="_blank" rel="noopener">Бухгалтерия. Универсальная обработка дублей</a> · <a href="/analyst-portfolio/backlog/#TASK-013" target="_blank" rel="noopener">Настроить запрет правки закрытого периода</a></td></tr></tbody></table></div></section>
+
+    <section id="decisions"><div class="sec-head"><h2>Журнал решений и результатов</h2><span class="upd">обновлено 09.12.2026</span></div><div class="tbl"><table><thead><tr><th>Дата фиксации</th><th>Решение / результат</th><th>Основание</th></tr></thead><tbody><tr><td>09.12.2026</td><td>Обмен автоматизирован; прежний этап обследования закрыт</td><td>Журналы задач и подтверждение руководителя проекта</td></tr><tr><td>09.12.2026</td><td>Автоматизированы расчёт движений средств, сверка остатков и решения по расхождениям; в этом процессе ручные операции трёх специалистов заменены обработками; общий результат автоматизации бизнес-процессов — шесть специалистов, освобождённых от рутины</td><td><a href="/analyst-portfolio/backlog/#TASK-011" target="_blank" rel="noopener">Автоматизировать сверку ОСВ Компания А и Компания Б</a> · <a href="/analyst-portfolio/backlog/#TASK-048" target="_blank" rel="noopener">Доработать обработку расхождений accounting_demo</a></td></tr><tr><td>09.12.2026</td><td>Сложные используемые контрагенты защищены от необоснованного удаления</td><td><a href="/analyst-portfolio/backlog/#TASK-029" target="_blank" rel="noopener">Сделать обработку поиска дублей контрагентов</a> · <a href="/analyst-portfolio/backlog/#TASK-043" target="_blank" rel="noopener">Дубли контрагентов в accounting_demo</a> · <a href="/analyst-portfolio/backlog/#TASK-052" target="_blank" rel="noopener">Анализ рудиментных контрагентов accounting_demo</a></td></tr><tr><td>09.12.2026</td><td>Подготовленные ТЗ и аналитика не приравниваются к внедрению оставшихся механизмов</td><td>Состояния открытых задач</td></tr></tbody></table></div></section>
+
+    <section id="risks"><div class="sec-head"><h2>Остаточные риски и контроль</h2><span class="upd">обновлено 09.12.2026</span></div><div class="tbl"><table><thead><tr><th>Риск</th><th>Что делаем</th></tr></thead><tbody><tr><td>Повторное создание дублей</td><td>Завершить основную карточку и постоянный механизм контроля НСИ; не удалять используемые записи без проверки связей.</td></tr><tr><td>Ошибки первичных документов</td><td>Завершить УКД/УПД, склады и счета-фактуры на аванс; проверять исключения кредитной линии.</td></tr><tr><td>Новые изменения в уже автоматизированном обмене</td><td>Сопровождать правила и расписания, проверять изменения на контрольных данных, согласовать ответственного.</td></tr><tr><td>Изменение данных закрытого периода</td><td>Довести отдельный механизм запрета изменения периода; существующие ограничения очистки сохранять.</td></tr><tr><td>Закрепление эффекта автоматизации</td><td>Фиксировать длительность процесса и объём операций после внедрения, поддерживать пользовательские инструкции.</td></tr></tbody></table></div></section>
+
+    <section id="landscape">
+      <div class="sec-head"><h2>ИТ-ландшафт</h2><span class="upd">обновлено 09.12.2026</span></div>
+      <div class="tbl">
+        <table>
+          <thead><tr><th>Система</th><th>Конфигурация</th><th>Платформа</th><th>Примечание</th></tr></thead>
+          <tbody>
+            <tr><td><b>Основная база</b></td><td>Управление торговлей 10.3.7.8 (обычные формы)</td><td class="nw">8.3.22.2208</td><td>Работают все подразделения. Релиз снят с поддержки 1С с апреля 2024; конфигурация частично на поддержке</td></tr>
+            <tr><td><b>Бух. Компания А</b> <code>accounting_demo</code></td><td>Бухгалтерия предприятия 3.0.208.14 (по последнему ТЗ)</td><td class="nw">8.3.27.1936</td><td>Учёт обеих организаций (Компания А и Компания Б). Серверный режим, сервер <code>demo-server</code>, есть расширения</td></tr>
+            <tr><td><b>Обработка выгрузки</b></td><td>Внешняя «Выгрузка данных в Унифицированный обмен», вер. от 07.09.2026</td><td>—</td><td>Сопровождает Подрядчик; файл на сервере компании, в УТ подключён ссылкой. Внутри 19 версий правил (2010–2026), используется «ПравилаОбменаТекст30»</td></tr>
+            <tr><td><b>Бух. Компания Б</b></td><td>Отдельной базы нет</td><td>—</td><td>Прежняя база не используется; учёт ведётся в «Бух. Компания А»</td></tr>
+            <tr><td><b>ЗУП</b></td><td>Зарплата и управление персоналом 3</td><td>—</td><td>Обмен с БП через сетевой каталог <code>\\demo-server\exchange А</code></td></tr>
+            <tr><td><b>ЭДО</b></td><td>Диадок</td><td>—</td><td>Затрагивается в направлении «Первичные документы и НДС» (проблема «Грузоотправитель не из обособленного подразделения»)</td></tr>
+            <tr><td><b>Банки</b></td><td>Банк А, Банк Б (основные), прочие</td><td>—</td><td>Затрагиваются в направлении «Банк и платежи»</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="completed"><div class="sec-head"><h2>Закрытые работы и результаты</h2><span class="upd">обновлено 09.12.2026</span></div><div class="tbl"><table><thead><tr><th>Закрытая работа</th><th>Дата закрытия</th><th>Фактический результат</th></tr></thead><tbody><tr><td><a href="/analyst-portfolio/backlog/#TASK-001" target="_blank" rel="noopener">Обследовать текущую выгрузку УТ БП</a></td><td>2026-10-05</td><td>Обследованы действующая обработка и схема выгрузки УТ → БП; подготовлена основа для изменения процесса.</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-002" target="_blank" rel="noopener">Разобрать правила обмена от Подрядчик</a></td><td>2026-10-14</td><td>Разобраны действующие правила и зависимости обмена; результаты вынесены в отдельный технический аудит.</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-003" target="_blank" rel="noopener">Согласовать целевую схему обмена с бухгалтерией</a></td><td>2026-10-29</td><td>Целевая схема согласована с бухгалтерией; актуализация обмена завершена.</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-004" target="_blank" rel="noopener">Написать ТЗ Подрядчик на доработку обмена</a></td><td>2026-10-29</td><td>Требования к изменениям правил выпускались в составе связанных задач; аналитический этап закрыт.</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-009" target="_blank" rel="noopener">Получить ответы бухгалтерии и Подрядчик по обмену</a></td><td>2026-10-14</td><td>Вопросы к бухгалтерии и подрядчику закрыты в рамках анализа обмена.</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-011" target="_blank" rel="noopener">Автоматизировать сверку ОСВ Компания А и Компания Б</a></td><td>2026-10-28</td><td>Реализован автоматический расчёт и сопоставление движений денежных средств и товарных остатков двух баз. Специализированные обработки принимают решения без участия специалистов, заменили ручную работу трёх сотрудников и сократили время процесса.</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-029" target="_blank" rel="noopener">Сделать обработку поиска дублей контрагентов</a></td><td>2026-12-09</td><td>В УТ ликвидировано 500 тыс. дублей контрагентов, накопившихся с 2016 года. По итогам обработки ошибок не зарегистрировано. Около 1 тыс. карточек в 390 группах с критическими ссылками или закрытым периодом исключены из массовой обработки.</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-033" target="_blank" rel="noopener">Найти причину ошибок в актах сверки</a></td><td>2026-10-05</td><td>Совместно с владельцем процесса проверены акты сверки; источник расхождений найден в загрузке платёжных документов и ручных действиях. Диагностическая задача закрыта.</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-034" target="_blank" rel="noopener">Исправить перенос задолженности клиентов УТ База учёта</a></td><td>2026-10-05</td><td>Разбор переноса задолженности передан профильному специалисту и разработчикам. Закрыта передача задачи; отдельный подтверждённый итог внедрения в журнале не указан.</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-035" target="_blank" rel="noopener">Групповое изменение реквизитов accounting_demo</a></td><td>2026-10-07</td><td>Реализовано групповое исправление реквизитов банковских документов БП. После доработки обработка передана бухгалтерии; первичная проверка без ошибок.</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-036" target="_blank" rel="noopener">Анализ ЖурналаДокументов "Банковские выписки"</a></td><td>2026-10-28</td><td>Операции эквайринга загружаются с нужными аналитическими счетами; проблема исходного этапа закрыта.</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-037" target="_blank" rel="noopener">Ошибка индексов при изменении таблицы товаров (accounting_demo)</a></td><td>2026-10-07</td><td>Причина ошибки индексов найдена во временных файлах и кэше; проблема исправлена.</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-038" target="_blank" rel="noopener">Подключить интернет-поддержку в accounting_demo</a></td><td>2026-10-07</td><td>Выявлена причина недоступности интернет-поддержки — подписка сервиса в ИТС; дальнейшее восстановление передано ответственным.</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-043" target="_blank" rel="noopener">Дубли контрагентов в accounting_demo</a></td><td>2026-11-16</td><td>В БП удалено 550 дублей по ИНН + КПП и несколько неиспользуемых записей. Сложные используемые карточки оставлены на анализ; постоянный интерфейс остаётся отдельной задачей.</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-044" target="_blank" rel="noopener">Группы номенклатуры и услуг accounting_demo</a></td><td>2026-10-29</td><td>Группы номенклатуры при обмене РИБ → БП приведены к общим значениям «Товар» и «Услуга».</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-048" target="_blank" rel="noopener">Доработать обработку расхождений accounting_demo</a></td><td>2026-11-02</td><td>Доработано автоматическое формирование списаний по расхождениям: ограничение по сумме и дате. Решение проверено и передано бухгалтерии в штатную работу.</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-049" target="_blank" rel="noopener">ВыпискиБанка. Загрузка xml в 1С:УТ</a></td><td>2026-12-09</td><td>В УТ реализовано заполнение ставки и суммы НДС из назначения платежа. Доработка протестирована, все требования реализованы.</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-052" target="_blank" rel="noopener">Анализ рудиментных контрагентов accounting_demo</a></td><td>2026-11-09</td><td>Проанализированы связи старых карточек БП. Используемые контрагенты сохранены; необоснованное удаление запрещено, данные переданы на актуализацию.</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-053" target="_blank" rel="noopener">Составить вопросы на интервью со Банк А</a></td><td>2026-11-12</td><td>Подготовлены вопросы и материалы встречи со Банк А. Это подготовительный этап; внедрение SberAPI не подтверждено.</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-054" target="_blank" rel="noopener">accounting_demo. Подотчетные транзакции</a></td><td>2026-12-09</td><td>Исправлены распознавание подотчётных выплат, вид операции и статья; требования и проводки проверены, задача закрыта.</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-055" target="_blank" rel="noopener">Поступления оплат по QR</a></td><td>2026-12-09</td><td>Реализованы групповое исправление QR-поступлений и корректные правила последующей загрузки; доработка протестирована.</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-056" target="_blank" rel="noopener">ОтчетПродаж в ТС Торговая сеть</a></td><td>2026-11-13</td><td>Новый отчёт продаж протестирован и передан бухгалтерии для согласования с юристами; итог согласования не зафиксирован.</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-061" target="_blank" rel="noopener">Найти чем обосновывается кредитная линия в продажах товаров</a></td><td>2026-11-25</td><td>Исследована связь кредитной линии с продажами; найдено основание для исключений в логике счетов-фактур на аванс. Анализ завершён, сам механизм ещё не внедрён.</td></tr><tr><td><a href="/analyst-portfolio/backlog/#TASK-062" target="_blank" rel="noopener">Проверка заполнения ИНН + КПП в карточке контрагента</a></td><td>2026-11-25</td><td>Правила проверки ИНН + КПП включены в ТЗ признака основной карточки. Аналитическая задача закрыта; реализация признака находится в разработке.</td></tr></tbody></table></div><p class="note">Смежная очистка и анализ НСИ включены по содержанию, даже если в карточке не указан проект. Отменённые и объединённые этапы не засчитаны как отдельные внедрения.</p></section>
+
+<footer>Внутренний документ проекта. Актуализация 09.12.2026: закрытые задачи бэклога и подтверждённые результаты работ.</footer>
+  </main>
+</div>
+
+
+
+\n
+</body></html>
