@@ -11,7 +11,7 @@
   "external_resource_loads": 0,
   "document_metadata_checked": true,
   "prototype_browser_checks": "passed",
-  "snapshot": "2026-12-09",
+  "snapshot": "2026-12-11",
   "prepared": "2026-12-11",
   "counterparty_duplicates_eliminated": 500000,
   "duplicates_accumulated_since": 2016,
@@ -20,6 +20,10 @@
   "performance_improved": true,
   "nighttime_window_optimized": true,
   "result_clarified": "2026-12-11",
+  "business_functions_automated": 8,
+  "internal_process_speed_improvement_percent": 68.7,
+  "all_portfolio_tasks_completed": true,
+  "leadership_experience": "Ведущий специалист группы аналитики до лета 2026 года; рекрутинг и онбординг",
   "design_revision": "analyst-2026",
   "interface_checks": "case filters, disclosure, document search, mobile navigation, task links: passed"
 }
