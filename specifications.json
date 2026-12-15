@@ -1,95 +1,134 @@
 [
   {
     "topic": "advance-invoices",
-    "url": "https://docs.google.com/document/d/1KfPoKZwu36gA0dALsxPerFo646UAG16Kfk907TfOZWc",
+    "url": "https://docs.google.com/document/d/1r_pxFrHZvaQ3UlkKyW_0uzFyzHMI1XoaJSm-rfg0Uas/edit",
     "tasks": [
       "TASK-058"
-    ]
+    ],
+    "title": "Счета-фактуры на аванс в 1С УТ",
+    "representation": "original",
+    "content_unchanged": true
   },
   {
     "topic": "counterparty-dedup-accounting",
-    "url": "https://docs.google.com/document/d/1_M8HLlJGaVfxYye2TzrETaz-vrJ-s44wBJ2Icg85sns",
+    "url": "https://docs.google.com/document/d/1lz-clSyq-AYrFVgM8I9ZFydNdu8aAdvO/edit",
     "tasks": [
       "TASK-043"
-    ]
+    ],
+    "title": "Проверка физлиц и анализ дублей.docx",
+    "representation": "original",
+    "content_unchanged": true
   },
   {
     "topic": "safe-object-deletion",
-    "url": "https://docs.google.com/document/d/1EPoTL1curyDgx_eShDN53Avbp46pL_2_2fvLkX0871Q",
+    "url": "https://docs.google.com/document/d/1L7KN69uW2b96sqoaTrP89wj8Sdsk8Aok/edit",
     "tasks": [
       "TASK-030"
-    ]
+    ],
+    "title": "ТЗ_Удаление_помеченных_объектов_v3 .docx",
+    "representation": "original",
+    "content_unchanged": true
   },
   {
     "topic": "sber-api-estimate",
-    "url": "https://docs.google.com/document/d/1c5WmewXsFvAHZzul7XZDYddLiju36gFWgGgh1O0Ro-k",
+    "url": "https://docs.google.com/document/d/1DYlRM7jQaD6jqU-h6KWuO34PijB4Drh1/edit",
     "tasks": [
       "TASK-064",
       "TASK-012"
-    ]
+    ],
+    "title": "SberAPI отчет для руководства версия 8.docx",
+    "representation": "original",
+    "content_unchanged": true
   },
   {
     "topic": "messenger-comparison",
-    "url": "https://docs.google.com/document/d/1bI31hnOtkp3V8mRdBlLEyEQJdxx5DXxyoRbc9s-Fi0Q",
+    "url": "https://docs.google.com/document/d/1jBfCdKEEtrxqsq4sxx6xYhaHcXUT68HT/edit",
     "tasks": [
       "TASK-045"
-    ]
+    ],
+    "title": "Расчет ресурсов разработки мультиаккаунтинга версия 6.docx",
+    "representation": "original",
+    "content_unchanged": true
   },
   {
     "topic": "counterparty-dedup-trade",
-    "url": "https://docs.google.com/document/d/14dOYZckx3xghH6YrJKzYL7uzmeKsfegVLEl9V2UXwb4",
+    "url": "https://docs.google.com/document/d/1pNNA_LdqkZwTJmune-v3oqPtLXiEAKn_1qUo7ViO2y8/edit",
     "tasks": [
       "TASK-029"
-    ]
+    ],
+    "title": "ТЗ на обработку дублей контрагентов",
+    "representation": "original",
+    "content_unchanged": true
   },
   {
     "topic": "scheduled-jobs-audit",
-    "url": "https://docs.google.com/document/d/1BbyX-Lfrnu70mlmtOpzhBkNxZlh3VT9mu-1fjjPn028",
+    "url": "https://docs.google.com/document/d/1s84kA8zAL1A2i3HDB5WXoPGRo_-jvUA_/edit",
     "tasks": [
       "TASK-065",
       "TASK-028"
-    ]
+    ],
+    "title": "Аудит регл/фон заданий 1С УТ (расширенный) v3.docx",
+    "representation": "original",
+    "content_unchanged": true
   },
   {
     "topic": "bank-api-integration-2024",
-    "url": "https://docs.google.com/document/d/1kx_A631qSs2_o7sRPW-ryONXeLMK8QzaFEnBPyzeCPc",
+    "url": "https://docs.google.com/document/d/10DxsnYiNvHBMJheMYdxkMMvnuTJ_O7RB9RFqcFo2A6Y/edit",
     "tasks": [
       "TASK-066"
-    ]
+    ],
+    "title": "Sber API. Интеграция с банком",
+    "representation": "original",
+    "content_unchanged": true
   },
   {
     "topic": "llm-crm-integration",
-    "url": "https://docs.google.com/document/d/1Bu8gUQKrs3ovKrEzpr8iUahBTXhq4viCJ0WXT2TyAP8",
+    "url": "https://docs.google.com/document/d/1p2qXtF86VKn-4z3HgN4gGD9kXt1YrElGWI24tIwVJI0/edit",
     "tasks": [
       "TASK-067"
-    ]
+    ],
+    "title": "Внедрение модели LLM в бизнес",
+    "representation": "original",
+    "content_unchanged": true
   },
   {
     "topic": "esia-ebs-integration",
-    "url": "https://docs.google.com/document/d/1sJyxgAayZOaimOl30A5jmv7XfbxnVuLAF4P52Ol60lo",
+    "url": "https://docs.google.com/document/d/16S7QxA4F8HY9mTDNoUy4OLYHcTwkThtzdSfDX3BPDpw/edit",
     "tasks": [
       "TASK-068"
-    ]
+    ],
+    "title": "ЕСИА + ЕБС",
+    "representation": "original",
+    "content_unchanged": true
   },
   {
     "topic": "whatsapp-1c-integration",
-    "url": "https://docs.google.com/document/d/1hgLqEbfzISG9wPDadC9iL_omTPX-PV0ZlDpnYpiRaLU",
+    "url": "https://docs.google.com/document/d/1BXCD5-yHYUqj8uXQDLscTeA5XYPH_FjKmysTajjyaao/edit",
     "tasks": [
       "TASK-069"
-    ]
+    ],
+    "title": "WhatsApp API. Интеграция с WhatsApp",
+    "representation": "original",
+    "content_unchanged": true
   },
   {
     "topic": "mfo-data-integration",
-    "url": "https://docs.google.com/document/d/1eU85AmRbM1hoWIwvO10EEIpUMDFIBB5X0t-KVOHMbpY",
+    "url": "https://docs.google.com/document/d/12Xsg5vo35S_A1MaaW5HKEiMS-1Li3T6y43FjDbGgWDg/edit",
     "tasks": [
       "TASK-070"
-    ]
+    ],
+    "title": "1С МФО. Интеграция с внешней системой",
+    "representation": "original",
+    "content_unchanged": true
   },
   {
     "topic": "pledge-registry-integration",
-    "url": "https://docs.google.com/document/d/1KBHztDeChsc7nsPVt7OXSyGYzzf9lGT1la-GVlt7rCE",
+    "url": "https://docs.google.com/document/d/1oH9HGDa4Gn2W7kP2aR3K7veUfWloWMm7CBp0CDf0GqI/edit",
     "tasks": [
       "TASK-071"
-    ]
+    ],
+    "title": "Автоматизация процесса регистрации залога (Vipnet)",
+    "representation": "original",
+    "content_unchanged": true
   }
 ]

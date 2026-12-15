@@ -4,15 +4,14 @@
   "interactive_prototypes": 5,
   "documents": 21,
   "google_docs": 13,
-  "document_pages_reviewed": 198,
   "images_checked": 73,
   "privacy_findings": 0,
   "broken_local_links": 0,
   "external_resource_loads": 0,
   "document_metadata_checked": true,
   "prototype_browser_checks": "passed",
-  "snapshot": "2026-12-11",
-  "prepared": "2026-12-11",
+  "snapshot": "2026-12-15",
+  "prepared": "2026-12-15",
   "counterparty_duplicates_eliminated": 500000,
   "duplicates_accumulated_since": 2016,
   "specialists_freed_from_routine": 6,
@@ -25,5 +24,8 @@
   "all_portfolio_tasks_completed": true,
   "leadership_experience": "Ведущий специалист группы аналитики до лета 2026 года; рекрутинг и онбординг",
   "design_revision": "analyst-2026",
-  "interface_checks": "case filters, disclosure, document search, mobile navigation, task links: passed"
+  "interface_checks": "case filters, disclosure, document search, mobile navigation, task links: passed",
+  "original_specifications": 13,
+  "specification_content_unchanged": true,
+  "reduced_specification_downloads_removed": true
 }
